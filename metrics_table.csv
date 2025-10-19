@@ -1,0 +1,4 @@
+Program No.,No. Of Nodes (N),No. Of Edges (E),Cyclomatic Complexity (CC)
+Program 1 (tetris.c),23,33,12
+Program 2 (slot_machine.c),16,21,7
+Program 3 (hangman.c),16,20,6
